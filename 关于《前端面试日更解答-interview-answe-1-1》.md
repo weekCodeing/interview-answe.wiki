@@ -1,5 +1,3 @@
-# 关于《前端面试日更解答 interview-answe 1+1》
-
 ## 前端面试日更解答 interview-answe 1+1
 
 ### 简介
